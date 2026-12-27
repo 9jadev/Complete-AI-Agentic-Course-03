@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets
+.env
+
+# Personal documents and data built from them
+data/pdf/
+data/vector_store/
+faiss_store/
+
+# macOS
+.DS_Store

@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu<1.16
+chromadb>=1.0
+langchain-groq
+python-dotenv
+typesense
+langchain_openai
+langchain_deepseek
+langgraph
+langchain-chroma
+langchain-huggingface
